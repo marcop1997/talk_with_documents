@@ -1,0 +1,59 @@
+# Core dependencies for Talk with Documents system
+llama-index-core>=0.10.0
+llama-parse>=0.4.0
+llama-index-readers-file>=0.1.0
+smolagents>=0.1.0
+pypdf>=3.0.0
+
+# LlamaIndex integrations
+llama-index-vector-stores-chroma>=0.1.0
+llama-index-llms-groq>=0.1.0
+# Nota: Groq embeddings sono gestiti tramite llama-index-llms-groq o GroqEmbedding direttamente
+
+# ChromaDB per persistenza vettoriale locale
+chromadb>=0.4.0
+
+# LiteLLM per modelli LLM (incluso Groq)
+litellm>=1.0.0
+
+# Groq SDK (opzionale, LiteLLM può gestirlo direttamente)
+groq>=0.4.0
+
+# Langfuse per tracing e monitoring
+langfuse>=2.0.0
+
+# OpenTelemetry per tracing
+opentelemetry-api>=1.20.0
+opentelemetry-sdk>=1.20.0
+opentelemetry-exporter-otlp-proto-http>=1.20.0
+
+# Async support
+aiohttp>=3.9.0
+asyncio>=3.4.3
+
+# LangGraph compatibility
+langgraph>=0.0.1
+langchain>=0.1.0
+langchain-groq>=0.1.0
+langchain-core>=0.1.0
+
+# Additional utilities
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+
+# HuggingFace Hub per autenticazione e accesso a modelli/tool
+huggingface_hub>=0.20.0
+
+# LlamaIndex HuggingFace embeddings (opzionale, per modelli HF)
+llama-index-embeddings-huggingface>=0.1.0
+
+# Data analysis per analisi scadenze contrattuali
+pandas>=2.0.0
+
+# Visualizzazione dati per report e grafici
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Optional but recommended
+openai>=1.0.0  # If using OpenAI models
+anthropic>=0.18.0  # If using Claude models
